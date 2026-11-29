@@ -11,6 +11,7 @@ Package : fr.m2.pokequiz.
 | --- | --- | --- |-------------|
 | Lab 1 | Environnement, projet et premier lancement | [docs/lab01.md](./docs/lab01.md) | lab01       |
 | Lab 2 | Domaine du quiz (moteur, score, vérification des réponses) et tests | [REPONSES-lab02.md](./REPONSES-lab02.md) | lab02       |
+| Lab 3 | Écrans Compose (thème, ressources FR/EN, navigation provisoire) avec données factices | [NOTES.md](./NOTES.md) | lab03       |
 
 ## Structure du projet
 
